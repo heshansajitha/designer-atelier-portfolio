@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="divider">
+<path d="M0 32 Q 150 6 300 32 T 600 32 T 900 32 T 1200 32" fill="none" stroke="#1D4ED8" stroke-width="2.5" opacity="0.8"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 32 Q 150 6 300 32 T 600 32 T 900 32 T 1200 32;M0 32 Q 150 58 300 32 T 600 32 T 900 32 T 1200 32;M0 32 Q 150 6 300 32 T 600 32 T 900 32 T 1200 32"/></path>
+<path d="M0 32 Q 150 22 300 32 T 600 32 T 900 32 T 1200 32" fill="none" stroke="#FACC15" stroke-width="2" opacity="0.85"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 32 Q 150 22 300 32 T 600 32 T 900 32 T 1200 32;M0 32 Q 150 42 300 32 T 600 32 T 900 32 T 1200 32;M0 32 Q 150 22 300 32 T 600 32 T 900 32 T 1200 32"/></path>
+<circle cx="600" cy="32" r="5" fill="#141413"><animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
